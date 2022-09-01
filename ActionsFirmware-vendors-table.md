@@ -1,8 +1,9 @@
-The table displays only the latest versions, as of 2022/02/04.
+The table displays only the latest versions, as of 2022/09/01.
 
 | Vendor string | Firmware version | ActionsFirmware version | `/etc/version.conf` date |
 | --- | --- | --- | --- |
-| am_8268B_anycast-dongle_8Mkey | 18560038 | 1.40 | 2022/01/10 |
+| am_8280_sz_qf12 | 20220424 | 1.40 | 2022/04/24 |
+| am_8268B_anycast-dongle_8Mkey | 18560041 | 1.40 | 2022/04/01 |
 | am_8268B_anycast-dongle_keyswitch | 18448007 | 1.40 | 2020/07/23 |
 | mirawire | 18296001 | 1.40 | 2019/08/01 |
 | mirawire_8252n_8M | 18296001 | 1.40 | 2019/07/29 |
